@@ -1,0 +1,49 @@
+/* アプリサポートサイト共通スタイル */
+:root {
+  --ink: #1b1f24;
+  --sub: #6b7480;
+  --line: #e8ebef;
+  --bg: #f7f8fa;
+  --card: #ffffff;
+  --accent: #ff6f91;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Noto Sans JP", sans-serif;
+  line-height: 1.8;
+  -webkit-text-size-adjust: 100%;
+}
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+h1 { font-size: 1.5rem; margin: 0 0 4px; }
+h2 { font-size: 1.05rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+p, li { font-size: 0.95rem; }
+a { color: var(--accent); }
+.meta { color: var(--sub); font-size: 0.8rem; margin-bottom: 24px; }
+.card {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin: 14px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.card h2 { border: none; margin: 0 0 4px; padding: 0; }
+.card p { margin: 4px 0; }
+.links { margin-top: 8px; }
+.links a { margin-right: 16px; font-size: 0.9rem; font-weight: 600; }
+.q { font-weight: 700; margin-top: 16px; }
+.a { margin: 2px 0 0; color: var(--sub); }
+footer {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  color: var(--sub);
+  font-size: 0.75rem;
+}
